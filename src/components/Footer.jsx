@@ -39,7 +39,7 @@ function Footer() {
 
         {/* Copyright */}
         <p className="text-[#2e3d5c] text-xs font-mono">
-          © {year} <span className="text-cyan">{SITE_NAME} Ahmed</span>. Crafted with ❤️ using React + Tailwind.
+          © {year} <span className="text-cyan">Mohammed {SITE_NAME}</span>. Crafted with ❤️ using React + Tailwind.
         </p>
 
       </div>

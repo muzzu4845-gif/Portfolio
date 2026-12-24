@@ -1,4 +1,4 @@
-export const SITE_NAME = 'Muzamil'
+export const SITE_NAME = 'Muzammil'
 
 export const NAV_LINKS = [
   { label: 'About',      href: '#about' },
@@ -28,7 +28,7 @@ export const SOCIAL_LINKS = [
 
 export const HERO_DATA = {
   greeting: 'Hi, I\'m',
-  name: 'Muzamil Ahmed',
+  name: 'Mohammed Muzammil',
   role: 'Full Stack Developer',
   tagline:
     'I build fast, modern web applications using the MERN stack — from pixel-perfect frontends to scalable backends.',
@@ -40,7 +40,7 @@ export const ABOUT_DATA = {
   heading: 'Passionate about building real-world web apps',
   avatar: '👨‍💻',
   paragraphs: [
-    "I'm Muzamil Ahmed, a Full Stack Developer with 1 year of hands-on experience building MERN stack applications. I love turning ideas into clean, functional products.",
+    "I'm Mohammed Muzammil, a Full Stack Developer with 1 year of hands-on experience building MERN stack applications. I love turning ideas into clean, functional products.",
     'I specialize in React.js on the frontend and Node.js + Express + MongoDB on the backend. Every project I take on, I give it my full attention to performance, design, and user experience.',
   ],
   stats: [
